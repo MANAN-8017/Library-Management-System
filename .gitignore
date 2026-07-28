@@ -1,0 +1,90 @@
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+out/
+
+.github/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Eclipse
+# =========================
+.project
+.classpath
+.settings/
+
+# =========================
+# NetBeans
+# =========================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# =========================
+# Maven
+# =========================
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Ignore local Maven config (optional)
+.mvn/
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Spring Boot
+# =========================
+application-local.properties
+application-local.yml
+
+# =========================
+# Postman
+# =========================
+.postman/
+postman/
+
+# =========================
+# Generated Files
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
